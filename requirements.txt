@@ -1,0 +1,4 @@
+# PyTorch version CPU (pas de carte NVIDIA) : installer d'abord avec
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+ultralytics>=8.3
+opencv-python>=4.10
